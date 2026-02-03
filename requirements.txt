@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+python-dotenv
+pydantic
+langchain
+langchain-openai
+langchain-groq
+langgraph
+pyautogen
+semantic-kernel
+langfuse
+chromadb
+httpx
